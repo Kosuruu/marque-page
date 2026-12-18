@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr" data-genre="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marque-page</title>
+<meta name="description" content="Les sorties dark romance, romantasy et fantasy, en français, anglais et espagnol.">
+<meta name="theme-color" content="#2A0F17">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Marque-page">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/bodoni-moda-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Marque-page</h1>
+    <button class="pile-btn" id="pileBtn" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>
+      <span>Ma pile</span><b id="pileCount">0</b>
+    </button>
+  </div>
+  <nav class="genres" aria-label="Genre">
+    <button data-genre="dark" aria-pressed="true">Dark romance</button>
+    <button data-genre="romantasy" aria-pressed="false">Romantasy</button>
+    <button data-genre="fantasy" aria-pressed="false">Fantasy</button>
+  </nav>
+  <div class="filters">
+    <div class="seg" role="group" aria-label="Langue" id="langs">
+      <button data-lang="all" aria-pressed="true">Toutes</button>
+      <button data-lang="fr" aria-pressed="false">Français</button>
+      <button data-lang="en" aria-pressed="false">Anglais</button>
+      <button data-lang="es" aria-pressed="false">Espagnol</button>
+    </div>
+    <div class="seg" role="group" aria-label="Période" id="when">
+      <button data-when="soon" aria-pressed="true">À paraître</button>
+      <button data-when="out" aria-pressed="false">Déjà sortis</button>
+    </div>
+  </div>
+</header>
+
+<main id="list" aria-live="polite"></main>
+
+<footer class="foot">
+  <p id="updated"></p>
+  <p>Données : Open Library. Les dates annoncées peuvent changer.</p>
+</footer>
+
+<dialog id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheet-inner">
+    <button class="close" id="closeSheet" aria-label="Fermer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img id="sheetCover" alt="">
+    <div class="sheet-text">
+      <h2 id="sheetTitle"></h2>
+      <p class="sheet-author" id="sheetAuthor"></p>
+      <dl class="facts" id="sheetFacts"></dl>
+      <div class="actions">
+        <button class="primary" id="sheetPile"></button>
+        <a id="sheetBooknode" target="_blank" rel="noopener">Voir sur Booknode</a>
+        <a id="sheetLink" target="_blank" rel="noopener">Fiche complète</a>
+      </div>
+      <p class="desc" id="sheetDesc"></p>
+    </div>
+  </div>
+</dialog>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>

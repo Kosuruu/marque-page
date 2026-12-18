@@ -1,0 +1,30 @@
+name: Mise à jour des sorties
+
+on:
+  schedule:
+    - cron: "15 3 * * *"   # chaque nuit vers 4 h (heure de Paris)
+  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collecter les sorties
+        env:
+          GOOGLE_BOOKS_KEY: ${{ secrets.GOOGLE_BOOKS_KEY }}
+        run: node scripts/fetch.mjs
+      - name: Enregistrer la nouvelle liste
+        run: |
+          git config user.name "marque-page-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/books.json
+          git diff --cached --quiet || git commit -m "Sorties du $(date +%d/%m/%Y)"
+          git push

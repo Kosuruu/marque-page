@@ -1,0 +1,16 @@
+{
+  "name": "Marque-page",
+  "short_name": "Marque-page",
+  "description": "Les sorties dark romance, romantasy et fantasy.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2A0F17",
+  "theme_color": "#2A0F17",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
