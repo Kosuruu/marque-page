@@ -129,7 +129,7 @@ async function main() {
   const books = new Map();
 
   const add = b => {
-    if (!b.cover) return;   // une appli de couvertures : pas de couverture, pas de livre
+    if (!b.cover && !b.followed) return;   // une appli de couvertures : pas de couverture, pas de livre (sauf séries suivies)
     if (/\b(volume|vol\.|omnibus|box set|coffret|graphic novel|comics?)\b/i.test(b.title)) return;
     // Pour une date imprécise (« 2026 », « mars 2026 »), on compare avec la fin de la période
     const [y, m] = b.date.split('-').map(Number);
@@ -171,6 +171,45 @@ async function main() {
         publisher: v.publisher || '', isbn: (v.industryIdentifiers || [])[0]?.identifier || '',
         link: v.infoLink || '', description: (v.description || '').slice(0, 1400),
       });
+    }
+  }
+
+  // Séries et auteurs suivis : recherche ciblée, genre imposé, couverture facultative
+  let suivis = [];
+  try { suivis = JSON.parse(await readFile(new URL('../data/suivis.json', import.meta.url), 'utf8')).suivis || []; } catch {}
+  for (const s of suivis) {
+    const lang = s.langue || 'fr';
+    const olQ = s.titre ? `title:"${s.titre}"` : `author:"${s.auteur}"`;
+    const j = await getJson('https://openlibrary.org/search.json?' + new URLSearchParams({ q: `${olQ} language:${LANGS[lang]}`, sort: 'new', limit: '20', fields: FIELDS }));
+    await sleep(1100);
+    for (const d of j?.docs || []) {
+      const ed = (d.editions?.docs || []).find(e => (e.language || []).includes(LANGS[lang]));
+      const p = parseDate(ed?.publish_date?.[0]) || (d.first_publish_year ? { y: d.first_publish_year } : null);
+      if (!p) continue;
+      const cover = ed?.cover_i || d.cover_i;
+      add({
+        id: `ol:${d.key}:${lang}`, source: 'openlibrary', workKey: d.key, genre: s.genre, lang, followed: true,
+        title: ed?.title || d.title, authors: d.author_name || [], date: toIso(p), precision: precision(p),
+        cover: cover ? `https://covers.openlibrary.org/b/id/${cover}-L.jpg` : '',
+        publisher: ed?.publisher?.[0] || '', isbn: ed?.isbn?.[0] || '', link: `https://openlibrary.org${ed?.key || d.key}`,
+      });
+    }
+    if (process.env.GOOGLE_BOOKS_KEY) {
+      const gq = s.titre ? `intitle:"${s.titre}"` : `inauthor:"${s.auteur}"`;
+      const g = await getJson('https://www.googleapis.com/books/v1/volumes?' + new URLSearchParams({ q: gq, orderBy: 'newest', langRestrict: lang, maxResults: '20', key: process.env.GOOGLE_BOOKS_KEY }));
+      await sleep(400);
+      for (const it of g?.items || []) {
+        const v = it.volumeInfo || {};
+        const p = parseDate(v.publishedDate);
+        if (!p) continue;
+        add({
+          id: `gb:${it.id}`, source: 'googlebooks', genre: s.genre, lang, followed: true,
+          title: v.title + (v.subtitle ? ` — ${v.subtitle}` : ''), authors: v.authors || [], date: toIso(p), precision: precision(p),
+          cover: (v.imageLinks?.thumbnail || '').replace('http://', 'https://').replace('&edge=curl', ''),
+          publisher: v.publisher || '', isbn: (v.industryIdentifiers || [])[0]?.identifier || '',
+          link: v.infoLink || '', description: (v.description || '').slice(0, 1400),
+        });
+      }
     }
   }
 

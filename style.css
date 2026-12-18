@@ -48,6 +48,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .brand h1 { margin: 0; font: italic 500 1.35rem/1 var(--serif); color: var(--soft); letter-spacing: .01em; }
 .pile-btn { display: inline-flex; align-items: center; gap: 7px; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--soft); font-size: .9rem; }
 .pile-btn svg { width: 15px; height: 15px; fill: currentColor; }
+#addBtn svg { fill: none; stroke: currentColor; stroke-width: 2.2; }
+.top-actions { display: flex; gap: 8px; }
+@media (max-width: 400px) { #addBtn span { display: none; } }
 .pile-btn b { font-weight: 600; color: var(--ink); }
 .pile-btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .pile-btn[aria-pressed="true"] b { color: var(--on-accent); }
@@ -93,6 +96,13 @@ main { max-width: 1180px; margin: 0 auto; padding: 8px 20px 40px; }
 .book:hover img { transform: scale(1.03); }
 .book .title { font: 600 1.02rem/1.25 var(--serif); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .book .meta { font-size: .85rem; color: var(--soft); line-height: 1.35; margin-top: -4px; }
+/* Couverture des ajouts perso : le titre composé en Bodoni, à l'encre du genre */
+.book .blank {
+  position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 14px 12px;
+  background: linear-gradient(160deg, var(--raised), var(--bg));
+  border: 1px solid var(--line); border-radius: inherit;
+  font: italic 600 1.15rem/1.15 var(--serif); color: var(--accent);
+}
 .book .new { position: absolute; top: 8px; left: 8px; background: var(--accent); color: var(--on-accent); font-size: .72rem; font-weight: 600; padding: 3px 8px; border-radius: 999px; }
 .book .saved { position: absolute; top: 0; right: 10px; width: 18px; height: 26px; background: var(--accent); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%); }
 
@@ -133,6 +143,22 @@ dialog::backdrop { background: rgba(0,0,0,.55); }
 @media (min-width: 760px) { .desc { grid-column: 2; } }
 .close { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; }
 .close svg { width: 18px; height: 18px; stroke: var(--soft); stroke-width: 2; fill: none; }
+
+/* ---------- Formulaire d'ajout ---------- */
+.add-form { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+@media (min-width: 760px) { .add-form { width: min(520px, 92vw); } }
+.add-form h2 { margin: 0; font: 600 1.45rem/1.2 var(--serif); }
+.add-form .hint { margin: 0 0 4px; color: var(--soft); font-size: .9rem; max-width: 50ch; }
+.add-form label { display: flex; flex-direction: column; gap: 5px; font-size: .85rem; color: var(--soft); }
+.add-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.add-form input, .add-form select, .add-form textarea {
+  font: 400 1rem/1.3 var(--sans); color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%;
+  color-scheme: dark;
+}
+.add-form input:focus-visible, .add-form select:focus-visible, .add-form textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.add-form .actions { margin: 6px 0 0; }
+[hidden] { display: none !important; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

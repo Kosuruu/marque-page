@@ -1,5 +1,5 @@
 // Permet d'ouvrir l'appli sans réseau (avec la dernière liste connue).
-const VERSION = 'mp-v1';
+const VERSION = 'mp-v2';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png',
   'fonts/bodoni-moda-latin-500-italic.woff2', 'fonts/bodoni-moda-latin-600-normal.woff2', 'fonts/figtree-latin-400-normal.woff2', 'fonts/figtree-latin-600-normal.woff2'];
 

@@ -1,0 +1,6 @@
+{
+  "_aide": "Séries et auteurs que le robot cherche spécialement chaque nuit. Ajouter une ligne : { \"titre\": \"...\" } ou { \"auteur\": \"...\" }, avec le genre (dark, romantasy, fantasy).",
+  "suivis": [
+    { "titre": "Les Héritiers du Chaos", "genre": "romantasy", "langue": "fr" }
+  ]
+}

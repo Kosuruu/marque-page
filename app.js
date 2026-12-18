@@ -18,6 +18,7 @@ const state = {
   pileView: false,
   pile: new Map(store.get('pile', []).map(b => [b.id, b])),   // on garde le livre entier : il reste même s'il sort de la liste
   books: [],
+  custom: store.get('custom', []),   // sorties ajoutées à la main sur ce téléphone
   lastVisit: store.get('lastVisit', null),
 };
 
@@ -28,6 +29,12 @@ function periodEnd(b) {
   if (b.precision === 'year') return `${y}-12-31`;
   if (b.precision === 'month') return new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10);
   return b.date;
+}
+const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// Les ajouts perso disparaissent d'eux-mêmes quand le robot trouve le même livre
+function allBooks() {
+  const known = new Set(state.books.map(b => norm(b.title)));
+  return [...state.books, ...state.custom.filter(b => !known.has(norm(b.title)))];
 }
 const isSoon = b => periodEnd(b) >= todayIso;
 const isNew = b => state.lastVisit && b.firstSeen > state.lastVisit;
@@ -49,7 +56,7 @@ function visibleBooks() {
     return [...state.pile.values()].filter(b => state.lang === 'all' || b.lang === state.lang)
       .sort((a, b) => a.date.localeCompare(b.date));
   }
-  const list = state.books.filter(b => b.genre === state.genre && (state.lang === 'all' || b.lang === state.lang)
+  const list = allBooks().filter(b => b.genre === state.genre && (state.lang === 'all' || b.lang === state.lang)
     && (state.when === 'soon' ? isSoon(b) : !isSoon(b)));
   // Dates précises d'abord ; les « courant 2026 » à la fin de leur année
   const key = b => `${b.date.slice(0, 4)}${b.precision === 'year' ? '-99' : b.date.slice(4)}`;
@@ -66,14 +73,18 @@ function bookCard(b) {
   const lang = state.lang === 'all' ? ` en ${LANG_NAMES[b.lang].toLowerCase()}` : '';
   el.innerHTML = `
     <span class="cover">
-      <img loading="lazy" decoding="async" alt="">
+      ${b.cover ? '<img loading="lazy" decoding="async" alt="">' : '<span class="blank"></span>'}
       ${isNew(b) ? '<span class="new">Nouveau</span>' : ''}
       ${state.pile.has(b.id) ? '<span class="saved" aria-label="Dans ma pile"></span>' : ''}
     </span>
     <span class="title"></span>
     <span class="meta"></span>`;
-  el.querySelector('img').src = b.cover;
-  el.querySelector('img').addEventListener('error', e => { e.target.remove(); }, { once: true });
+  if (b.cover) {
+    el.querySelector('img').src = b.cover;
+    el.querySelector('img').addEventListener('error', e => { e.target.remove(); }, { once: true });
+  } else {
+    el.querySelector('.blank').textContent = b.title;
+  }
   el.querySelector('.title').textContent = b.title;
   el.querySelector('.meta').textContent = who;
   el.querySelector('.meta').append(document.createElement('br'), `${dateLabel(b)}${lang}`);
@@ -124,10 +135,12 @@ function render() {
 let current = null;
 function openSheet(b) {
   current = b;
-  $('#sheetCover').src = b.cover;
+  $('#sheetCover').hidden = !b.cover;
+  if (b.cover) $('#sheetCover').src = b.cover;
+  $('#sheetRemove').hidden = b.source !== 'perso';
   $('#sheetTitle').textContent = b.title;
   $('#sheetAuthor').textContent = (b.authors || []).join(', ');
-  const facts = [['Sortie', dateLabel(b, true)], ['Langue', LANG_NAMES[b.lang]], ['Éditeur', b.publisher], ['ISBN', b.isbn]];
+  const facts = [['Ajouté par', b.source === 'perso' ? 'toi' : ''], ['Sortie', dateLabel(b, true)], ['Langue', LANG_NAMES[b.lang]], ['Éditeur', b.publisher], ['ISBN', b.isbn]];
   $('#sheetFacts').replaceChildren(...facts.filter(f => f[1]).flatMap(([k, v]) => {
     const dt = document.createElement('dt'); dt.textContent = k;
     const dd = document.createElement('dd'); dd.textContent = v;
@@ -136,7 +149,8 @@ function openSheet(b) {
   $('#sheetDesc').textContent = b.description || "Pas encore de résumé pour ce livre.";
   const q = `${b.title} ${(b.authors || [])[0] || ''}`.trim();
   $('#sheetBooknode').href = `https://www.google.com/search?q=${encodeURIComponent('site:booknode.com ' + q)}`;
-  $('#sheetLink').href = b.link;
+  $('#sheetLink').hidden = !b.link;
+  if (b.link) $('#sheetLink').href = b.link;
   updatePileButton();
   $('#sheet').showModal();
 }
@@ -152,6 +166,41 @@ $('#sheetPile').addEventListener('click', () => {
 $('#closeSheet').addEventListener('click', () => $('#sheet').close());
 $('#sheet').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 
+$('#sheetRemove').addEventListener('click', () => {
+  state.custom = state.custom.filter(b => b.id !== current.id);
+  state.pile.delete(current.id);
+  store.set('custom', state.custom);
+  store.set('pile', [...state.pile.values()]);
+  $('#sheet').close();
+  render();
+});
+
+// ---------- Ajouter une sortie à la main ----------
+$('#addBtn').addEventListener('click', () => {
+  const f = $('#addForm');
+  f.reset();
+  f.genre.value = state.genre;
+  $('#addSheet').showModal();
+});
+$('#addCancel').addEventListener('click', () => $('#addSheet').close());
+$('#addForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target;
+  const b = {
+    id: 'perso:' + Date.now(), source: 'perso',
+    title: f.booktitle.value.trim(), authors: f.author.value.trim() ? [f.author.value.trim()] : [],
+    date: f.date.value, precision: 'day', genre: f.genre.value, lang: f.lang.value,
+    cover: '', publisher: '', isbn: '', link: '', description: f.note.value.trim(), firstSeen: new Date().toISOString(),
+  };
+  state.custom.push(b);
+  store.set('custom', state.custom);
+  $('#addSheet').close();
+  state.genre = b.genre; state.pileView = false; state.lang = 'all';
+  state.when = isSoon(b) ? 'soon' : 'out';
+  render();
+  document.querySelector(`.book[data-id="${b.id}"]`)?.scrollIntoView({ block: 'center' });
+});
+
 // ---------- Commandes ----------
 for (const b of document.querySelectorAll('.genres button')) b.addEventListener('click', () => {
   state.genre = b.dataset.genre; state.pileView = false; store.set('genre', state.genre); render(); scrollTo({ top: 0 });
@@ -161,7 +210,9 @@ for (const b of document.querySelectorAll('#when button')) b.addEventListener('c
 $('#pileBtn').addEventListener('click', () => { state.pileView = !state.pileView; render(); scrollTo({ top: 0 }); });
 
 // ---------- Chargement ----------
+let lastLoad = 0;
 async function load() {
+  lastLoad = Date.now();
   try {
     const r = await fetch('data/books.json', { cache: 'no-cache' });
     const data = await r.json();
@@ -175,5 +226,9 @@ async function load() {
   store.set('lastVisit', new Date().toISOString());
 }
 load();
+// Quand elle revient sur l'appli restée ouverte en arrière-plan, on recharge la liste
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && Date.now() - lastLoad > 10 * 60 * 1000) load();
+});
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

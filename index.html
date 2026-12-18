@@ -20,10 +20,16 @@
 <header class="top">
   <div class="brand">
     <h1>Marque-page</h1>
+    <div class="top-actions">
+    <button class="pile-btn" id="addBtn" aria-label="Ajouter une sortie">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      <span>Ajouter</span>
+    </button>
     <button class="pile-btn" id="pileBtn" aria-pressed="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>
       <span>Ma pile</span><b id="pileCount">0</b>
     </button>
+    </div>
   </div>
   <nav class="genres" aria-label="Genre">
     <button data-genre="dark" aria-pressed="true">Dark romance</button>
@@ -65,10 +71,34 @@
         <button class="primary" id="sheetPile"></button>
         <a id="sheetBooknode" target="_blank" rel="noopener">Voir sur Booknode</a>
         <a id="sheetLink" target="_blank" rel="noopener">Fiche complète</a>
+        <button id="sheetRemove" hidden>Supprimer cet ajout</button>
       </div>
       <p class="desc" id="sheetDesc"></p>
     </div>
   </div>
+</dialog>
+
+<dialog id="addSheet" aria-labelledby="addTitle">
+  <form class="sheet-inner add-form" id="addForm">
+    <h2 id="addTitle">Ajouter une sortie</h2>
+    <p class="hint">Un livre qui manque ? Ajoute-le : il reste sur ce téléphone et disparaît tout seul quand la liste le trouve.</p>
+    <label>Titre<input name="booktitle" required autocomplete="off" placeholder="Les Héritiers du Chaos, tome 4"></label>
+    <label>Auteur<input name="author" autocomplete="off"></label>
+    <label>Date de sortie<input name="date" type="date" required></label>
+    <div class="row">
+      <label>Genre
+        <select name="genre"><option value="dark">Dark romance</option><option value="romantasy">Romantasy</option><option value="fantasy">Fantasy</option></select>
+      </label>
+      <label>Langue
+        <select name="lang"><option value="fr">Français</option><option value="en">Anglais</option><option value="es">Espagnol</option></select>
+      </label>
+    </div>
+    <label>Note<textarea name="note" rows="2" placeholder="Éditeur, édition collector…"></textarea></label>
+    <div class="actions">
+      <button class="primary" type="submit">Ajouter la sortie</button>
+      <button type="button" id="addCancel">Annuler</button>
+    </div>
+  </form>
 </dialog>
 
 <script src="app.js" type="module"></script>
