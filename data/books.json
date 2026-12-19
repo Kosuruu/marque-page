@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:38:04.729Z",
+ "updated": "2026-12-19T09:14:30.325Z",
  "books": [
   {
    "id": "ol:/works/OL45345941W:en",
@@ -651,25 +651,6 @@
    "link": "https://openlibrary.org/books/OL62532386M",
    "firstSeen": "2026-12-18T00:45:35.064Z",
    "description": ""
-  },
-  {
-   "id": "ol:/works/OL36748104W:fr",
-   "source": "openlibrary",
-   "workKey": "/works/OL36748104W",
-   "genre": "fantasy",
-   "lang": "fr",
-   "title": "L'œil de la veuve du chaos",
-   "authors": [
-    "Matt Dinniman"
-   ],
-   "date": "2026-08-27",
-   "precision": "day",
-   "cover": "https://covers.openlibrary.org/b/id/15261924-L.jpg",
-   "publisher": "Lorestone",
-   "isbn": "9782487700390",
-   "link": "https://openlibrary.org/books/OL62633224M",
-   "firstSeen": "2026-12-18T00:47:48.816Z",
-   "description": "A pantheon of forgotten gods. An old grudge between a talk show host, an heiress, and the man they shattered along the way. A rapidly deteriorating AI system. An inconvenient tiara upon the head of a friend.\n\n**It is bedlam on the eighth floor.**\nAs management reels from the unexpected conclusion of the seventh level, the surviving crawlers stumble onto the eighth and find themselves scattered. It’s a map based on Earth’s final days before the collapse, where ethereal, intangible ghosts of humanity go about their lives, oblivious of the impending doom. Living amongst these ghosts are monsters based in Earth lore. “Legendary” creatures tied to the geographical location they inhabit.\n\nEach team of crawlers is given a task: find and capture six of these beasts. The captured monsters will be turned into cards. Cards that can be summoned into battle again and again. The stronger, the deadlier, the better.\n\nAt the end of the floor, the bad guys will also have decks, and they will have some of the most powerful cards available. So it’s crucial to assemble the toughest squad possible.\n\nBut, like always, there is a catch. There’s always a catch.\n\nAs Carl and Donut know all too well, just because someone is captured, it doesn’t mean they have been tamed.\n\nHer name is Shi Maria. She’s easily the most powerful monster in their area. If they want to survive, they must capture her. But she i"
   },
   {
    "id": "ol:/works/OL46030634W:en",
