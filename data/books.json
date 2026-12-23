@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:15:11.661Z",
+ "updated": "2026-12-23T10:00:46.079Z",
  "books": [
   {
    "id": "ol:/works/OL45345941W:en",
@@ -364,6 +364,25 @@
    "isbn": "9798996210404",
    "link": "https://openlibrary.org/books/OL62135125M",
    "firstSeen": "2026-12-18T00:47:48.816Z",
+   "description": ""
+  },
+  {
+   "id": "ol:/works/OL46000302W:fr",
+   "source": "openlibrary",
+   "workKey": "/works/OL46000302W",
+   "genre": "fantasy",
+   "lang": "fr",
+   "title": "Panique à Halloween",
+   "authors": [
+    "Draven VIXEN"
+   ],
+   "date": "2026-01-01",
+   "precision": "year",
+   "cover": "https://covers.openlibrary.org/b/id/15774746-L.jpg",
+   "publisher": "DV EDITIONS",
+   "isbn": "9782493539717",
+   "link": "https://openlibrary.org/books/OL62570629M",
+   "firstSeen": "2026-12-23T10:00:46.079Z",
    "description": ""
   },
   {
@@ -746,6 +765,25 @@
    "link": "https://openlibrary.org/books/OL61567449M",
    "firstSeen": "2026-12-18T00:45:35.064Z",
    "description": "The only thing Jonathan Covey wants from the gloomy, moldering isle of Kelcarrow is to leave it. Summer is ending, and his friends are looking forward to college on the mainland, unaware that Jonathan was not accepted to join them. He'll be left behind with nothing but the ocean's haunts and a rising dread of being abandoned.\n\nIn an act of wild desperation, Jonathan pays a tithe to Scorpion Deep, an eldritch sea god who many of the locals have dismissed as myth. He wants to forget the past, he wants to follow his friends, and most of all he wants to finally escape.\n\nTo his shock and horror, the ritual works—Scorpion Deep awakens. And despite his terror, Jonathan can't help but feel drawn toward the ageless entity that seems just as mutually obsessed with him. As scales start growing down his spine and Scorpion Deep's adoration of him turns bloody, Jonathan realizes the only way to end the nightmare is to destroy the monster one way or another.\n\nBut once a god has awoken, the only way to be free is to pay a price of blood."
+  },
+  {
+   "id": "ol:/works/OL47362208W:fr",
+   "source": "openlibrary",
+   "workKey": "/works/OL47362208W",
+   "genre": "fantasy",
+   "lang": "fr",
+   "title": "Chaos Magique à Noël",
+   "authors": [
+    "Draven VIXEN"
+   ],
+   "date": "2026-11-01",
+   "precision": "day",
+   "cover": "https://covers.openlibrary.org/b/id/15774734-L.jpg",
+   "publisher": "Draven VIXEN",
+   "isbn": "",
+   "link": "https://openlibrary.org/books/OL64167007M",
+   "firstSeen": "2026-12-23T10:00:46.079Z",
+   "description": ""
   },
   {
    "id": "ol:/works/OL46110296W:en",
