@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:24:49.264Z",
+ "updated": "2026-12-25T10:34:25.923Z",
  "books": [
   {
    "id": "ol:/works/OL45345941W:en",
@@ -327,44 +327,6 @@
    "link": "https://openlibrary.org/books/OL62127037M",
    "firstSeen": "2026-12-18T00:47:48.816Z",
    "description": "When spring awakens, fae hearts follow.\n\nInspired by Beltane's fire, flowers, and freedom, ***Fae Tale Attraction*** is a collection of queer fae romances celebrating non-binary and femme boy–presenting characters finding love, identity, and their happily ever after.\n\nBetween enchanted realms and the mortal world, magic sparks, hearts awaken, and destiny blooms. Celebrate the beauty of true self and true love within stories that blossom with hope, sparkle with mischief, and remind us that love always finds a way to return like spring."
-  },
-  {
-   "id": "ol:/works/OL45032954W:en",
-   "source": "openlibrary",
-   "workKey": "/works/OL45032954W",
-   "genre": "romantasy",
-   "lang": "en",
-   "title": "Wicked Onyx",
-   "authors": [
-    "Debbie Cassidy"
-   ],
-   "date": "2026-01-01",
-   "precision": "year",
-   "cover": "https://covers.openlibrary.org/b/id/15234902-L.jpg",
-   "publisher": "Meredith Wild LLC",
-   "isbn": "9781964264295",
-   "link": "https://openlibrary.org/books/OL61432239M",
-   "firstSeen": "2026-12-18T00:47:48.816Z",
-   "description": ""
-  },
-  {
-   "id": "ol:/works/OL45629950W:en",
-   "source": "openlibrary",
-   "workKey": "/works/OL45629950W",
-   "genre": "romantasy",
-   "lang": "en",
-   "title": "Shadowmire",
-   "authors": [
-    "Reaghan Quinn"
-   ],
-   "date": "2026-01-01",
-   "precision": "year",
-   "cover": "https://covers.openlibrary.org/b/id/15256137-L.jpg",
-   "publisher": "Starweaver Publishing",
-   "isbn": "9798996210404",
-   "link": "https://openlibrary.org/books/OL62135125M",
-   "firstSeen": "2026-12-18T00:47:48.816Z",
-   "description": ""
   },
   {
    "id": "ol:/works/OL46000302W:fr",
