@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:34:25.923Z",
+ "updated": "2026-12-26T09:59:53.059Z",
  "books": [
   {
    "id": "ol:/works/OL45345941W:en",
@@ -327,6 +327,44 @@
    "link": "https://openlibrary.org/books/OL62127037M",
    "firstSeen": "2026-12-18T00:47:48.816Z",
    "description": "When spring awakens, fae hearts follow.\n\nInspired by Beltane's fire, flowers, and freedom, ***Fae Tale Attraction*** is a collection of queer fae romances celebrating non-binary and femme boy–presenting characters finding love, identity, and their happily ever after.\n\nBetween enchanted realms and the mortal world, magic sparks, hearts awaken, and destiny blooms. Celebrate the beauty of true self and true love within stories that blossom with hope, sparkle with mischief, and remind us that love always finds a way to return like spring."
+  },
+  {
+   "id": "ol:/works/OL45032954W:en",
+   "source": "openlibrary",
+   "workKey": "/works/OL45032954W",
+   "genre": "romantasy",
+   "lang": "en",
+   "title": "Wicked Onyx",
+   "authors": [
+    "Debbie Cassidy"
+   ],
+   "date": "2026-01-01",
+   "precision": "year",
+   "cover": "https://covers.openlibrary.org/b/id/15234902-L.jpg",
+   "publisher": "Meredith Wild LLC",
+   "isbn": "9781964264295",
+   "link": "https://openlibrary.org/books/OL61432239M",
+   "firstSeen": "2026-12-26T09:59:53.059Z",
+   "description": ""
+  },
+  {
+   "id": "ol:/works/OL45629950W:en",
+   "source": "openlibrary",
+   "workKey": "/works/OL45629950W",
+   "genre": "romantasy",
+   "lang": "en",
+   "title": "Shadowmire",
+   "authors": [
+    "Reaghan Quinn"
+   ],
+   "date": "2026-01-01",
+   "precision": "year",
+   "cover": "https://covers.openlibrary.org/b/id/15256137-L.jpg",
+   "publisher": "Starweaver Publishing",
+   "isbn": "9798996210404",
+   "link": "https://openlibrary.org/books/OL62135125M",
+   "firstSeen": "2026-12-26T09:59:53.059Z",
+   "description": ""
   },
   {
    "id": "ol:/works/OL46000302W:fr",
@@ -710,25 +748,6 @@
    "description": "You wake on a train with no name, no past, and a ticket that reads Destination: Unknown.\n\nOne moment the windows show quiet countryside. The next, impossible dreamscapes where logic twists and reality comes apart. Every door opens on another mystery. Every passenger is keeping something back. And the train itself feels alive.\n\nThen there is Lumi — appearing and vanishing like smoke, speaking in riddles, somehow knowing the path you forgot you were on. Your only ally in this shifting labyrinth, or the key to the truth you have been running from?\n\nAs the carriages warp time, feed on fear, and fight back against anyone who tries to reach the end of the track, you piece together the memory fragments that explain why part of you never wants to leave. The haunting liberation, when it comes, is not in remembering who you were. It is in deciding who you will become."
   },
   {
-   "id": "ol:/works/OL45148778W:en",
-   "source": "openlibrary",
-   "workKey": "/works/OL45148778W",
-   "genre": "romantasy",
-   "lang": "en",
-   "title": "Scorpion Deep",
-   "authors": [
-    "C. G. Drews"
-   ],
-   "date": "2026-10-29",
-   "precision": "day",
-   "cover": "https://covers.openlibrary.org/b/id/15229561-L.jpg",
-   "publisher": "Hachette Children's Group",
-   "isbn": "9781444983999",
-   "link": "https://openlibrary.org/books/OL61567449M",
-   "firstSeen": "2026-12-18T00:45:35.064Z",
-   "description": "The only thing Jonathan Covey wants from the gloomy, moldering isle of Kelcarrow is to leave it. Summer is ending, and his friends are looking forward to college on the mainland, unaware that Jonathan was not accepted to join them. He'll be left behind with nothing but the ocean's haunts and a rising dread of being abandoned.\n\nIn an act of wild desperation, Jonathan pays a tithe to Scorpion Deep, an eldritch sea god who many of the locals have dismissed as myth. He wants to forget the past, he wants to follow his friends, and most of all he wants to finally escape.\n\nTo his shock and horror, the ritual works—Scorpion Deep awakens. And despite his terror, Jonathan can't help but feel drawn toward the ageless entity that seems just as mutually obsessed with him. As scales start growing down his spine and Scorpion Deep's adoration of him turns bloody, Jonathan realizes the only way to end the nightmare is to destroy the monster one way or another.\n\nBut once a god has awoken, the only way to be free is to pay a price of blood."
-  },
-  {
    "id": "ol:/works/OL47362208W:fr",
    "source": "openlibrary",
    "workKey": "/works/OL47362208W",
@@ -1013,6 +1032,25 @@
    "link": "https://openlibrary.org/books/OL63628469M",
    "firstSeen": "2026-12-18T00:45:35.064Z",
    "description": "Naetalia hasn't seen her grandfather since she was twelve. Then his letter arrives, and with it an inheritance she never asked for: a place in the Bone Masonry Society, a centuries-old order that marks its members in fire and binds its chosen in blood. Caught between Nash and Kyeden, Naetalia must decide what she is willing to give for eternity, and who she is willing to lose.\n\nBlood binds. Bone endures. Marrow remembers.\n\nA new adult romantasy with a thriller edge, and the first book in the Blood & Bone Oaths series."
+  },
+  {
+   "id": "ol:/works/OL47441722W:es",
+   "source": "openlibrary",
+   "workKey": "/works/OL47441722W",
+   "genre": "fantasy",
+   "lang": "es",
+   "title": "Destino Áurico",
+   "authors": [
+    "Arthur Warrior"
+   ],
+   "date": "2026-12-24",
+   "precision": "day",
+   "cover": "https://covers.openlibrary.org/b/id/15777054-L.jpg",
+   "publisher": "Independently Published",
+   "isbn": "",
+   "link": "https://openlibrary.org/books/OL64272523M",
+   "firstSeen": "2026-12-26T09:59:53.059Z",
+   "description": "Book 1of the Quaerendo Invenietis trilogy.\n\nVhen Farrow has spent ten years hiding what she is. She’s very good at it: she takes on jobs, collects her pay, and never stays in one place for too long. Until a knight—trained to kill her kind—catches her losing control. He should turn her in. She should run away. Neither can bring themselves to do it. Some secrets burn so intensely that they cannot remain hidden."
   },
   {
    "id": "ol:/works/OL46697423W:en",
