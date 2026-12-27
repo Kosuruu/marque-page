@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:59:53.059Z",
+ "updated": "2026-12-27T10:18:12.590Z",
  "books": [
   {
    "id": "ol:/works/OL45345941W:en",
@@ -192,25 +192,6 @@
    "description": "*The Creators did not expect their beloved dragons to sail skyward upon their end. To curl into balls just beyond gravity’s grip, littering the sky with tombstones. With moons. They certainly did not expect them to FALL.*\n\nAs an assassin for the rebellion group Fíur du Ath, Raeve’s job is to complete orders and never get caught. When a rival bounty hunter turns her world upside down, blood spills, hearts break, and Raeve finds herself imprisoned by the Guild of Nobles—a group of powerful fae who turn her into a political statement.\n\nCrushed by the loss of his great love, Kaan Vaegor took the head of a king and donned his melted crown. Now on a tireless quest to quell the never-ebbing ache in his chest, he is lured by a clue into the capitol’s high-security prison where he stumbles upon the imprisoned Raeve …\n\nEchoes of the past race between them.\n\nThere’s more to their story than meets the eye, but some truths are too poisonous to swallow."
   },
   {
-   "id": "ol:/works/OL45361725W:en",
-   "source": "openlibrary",
-   "workKey": "/works/OL45361725W",
-   "genre": "romantasy",
-   "lang": "en",
-   "title": "Our Dark Incantations",
-   "authors": [
-    "Wanda Hellmund"
-   ],
-   "date": "2026-01-01",
-   "precision": "year",
-   "cover": "https://covers.openlibrary.org/b/id/15268083-L.jpg",
-   "publisher": "Headline Eternal",
-   "isbn": "9781035439911",
-   "link": "https://openlibrary.org/books/OL61821587M",
-   "firstSeen": "2026-12-18T00:47:48.816Z",
-   "description": ""
-  },
-  {
    "id": "ol:/works/OL45034492W:en",
    "source": "openlibrary",
    "workKey": "/works/OL45034492W",
@@ -247,6 +228,25 @@
    "link": "https://openlibrary.org/books/OL61433279M",
    "firstSeen": "2026-12-18T00:47:48.816Z",
    "description": "Jacks and Evangeline Fox have finally found their happily ever after.\n\nEverything here in the Hollow is wonderful and perfect.\n\nNothing is going to go wrong.\n\nNo one is keeping a secret . . . except for maybe one.\n\nBut don’t worry, it’s not going to rewrite reality or alter history or change the ending of Jacks and Evangeline’s story.\n\nDefinitely not."
+  },
+  {
+   "id": "ol:/works/OL45361725W:en",
+   "source": "openlibrary",
+   "workKey": "/works/OL45361725W",
+   "genre": "romantasy",
+   "lang": "en",
+   "title": "Our Dark Incantations",
+   "authors": [
+    "Wanda Hellmund"
+   ],
+   "date": "2026-01-01",
+   "precision": "year",
+   "cover": "https://covers.openlibrary.org/b/id/15268083-L.jpg",
+   "publisher": "Headline Eternal",
+   "isbn": "9781035439911",
+   "link": "https://openlibrary.org/books/OL61821587M",
+   "firstSeen": "2026-12-18T00:47:48.816Z",
+   "description": "After the war, ex-healer Mira Winters swore she’d never touch magic again. And yet here she is attending the newly reopened Ivercrest University, enrolled in the *wrong* magic department, paired up with the absolute *wrong* partner—the infuriating Aidric Dawson.\n\nInstead of learning how to make a potion strong enough to heal her incurable scar, Mira attends demonology lessons, casts deadly spells… and is accidentally dragged into a murder investigation on campus—one with devastating ripples that bleed into the magical world far beyond the university.\n\nEven more devastating? Aidric Dawson. Rumored to have been a high-ranking soldier during the war, the lethal Wielder is arrogant, aristocratic, and shrouded in secrets… but with his own wounds from the war, he may also be the only one who truly understands Mira.\n\nA labyrinth of clues pulls Mira and Aidric deep into a sinister plot hiding in the shadows of magical society, threatening war once more. Can the two enemies work together without losing their hearts—or their lives—in the process?"
   },
   {
    "id": "ol:/works/OL42419567W:en",
@@ -538,6 +538,25 @@
    "description": "**I'm Nikandr Morozov, Sovietnik of the Morozov Bratva.** Caroline comes from a family of traitors. She has nothing to recommend her but the fierce friendship of the Morozov women. She's brash, defiant, and infuriatingly beautiful. However, when we're taken by a greedy arms dealer in Moscow, I instantly claim that she's mine. How can I want her? But I'm keeping her. Whether she agrees, or not.\n\nIn fact, I prefer that she doesn't. I'll enjoy the fight.\n\n\n**Caroline:** It's hard enough to start over in New York City with the specter of my brothers' betrayal hanging over my head. I'm fleeing Boston and a madman in his crumbling Gothic mansion who seems to think I'm going to marry him.\n\nEnter Nikandr Morozov seems determined to prove I'm *unworthy* of association with the Morozov Bratva. He's arrogant, condescending, and he thinks he's going to take over my life because he's \"protecting\" me?\n\nOh, that is *not* going to happen."
   },
   {
+   "id": "ol:/works/OL47452360W:en",
+   "source": "openlibrary",
+   "workKey": "/works/OL47452360W",
+   "genre": "fantasy",
+   "lang": "en",
+   "title": "Turmoil",
+   "authors": [
+    "Yan & Sandor Ivich"
+   ],
+   "date": "2026-06-30",
+   "precision": "day",
+   "cover": "https://covers.openlibrary.org/b/id/15777248-L.jpg",
+   "publisher": "Yan & Sandor Ivich",
+   "isbn": "9798235755826",
+   "link": "https://openlibrary.org/books/OL64286855M",
+   "firstSeen": "2026-12-27T10:18:12.590Z",
+   "description": "Dark Epic Fantasy: Chronicle of Causality. Amoral systemic epic of consequence."
+  },
+  {
    "id": "ol:/works/OL45781375W:en",
    "source": "openlibrary",
    "workKey": "/works/OL45781375W",
@@ -746,6 +765,25 @@
    "link": "https://openlibrary.org/books/OL62877333M",
    "firstSeen": "2026-12-18T00:45:35.064Z",
    "description": "You wake on a train with no name, no past, and a ticket that reads Destination: Unknown.\n\nOne moment the windows show quiet countryside. The next, impossible dreamscapes where logic twists and reality comes apart. Every door opens on another mystery. Every passenger is keeping something back. And the train itself feels alive.\n\nThen there is Lumi — appearing and vanishing like smoke, speaking in riddles, somehow knowing the path you forgot you were on. Your only ally in this shifting labyrinth, or the key to the truth you have been running from?\n\nAs the carriages warp time, feed on fear, and fight back against anyone who tries to reach the end of the track, you piece together the memory fragments that explain why part of you never wants to leave. The haunting liberation, when it comes, is not in remembering who you were. It is in deciding who you will become."
+  },
+  {
+   "id": "ol:/works/OL45148778W:en",
+   "source": "openlibrary",
+   "workKey": "/works/OL45148778W",
+   "genre": "romantasy",
+   "lang": "en",
+   "title": "Scorpion Deep",
+   "authors": [
+    "C. G. Drews"
+   ],
+   "date": "2026-10-29",
+   "precision": "day",
+   "cover": "https://covers.openlibrary.org/b/id/15229561-L.jpg",
+   "publisher": "Hachette Children's Group",
+   "isbn": "9781444983999",
+   "link": "https://openlibrary.org/books/OL61567449M",
+   "firstSeen": "2026-12-27T10:18:12.590Z",
+   "description": "The only thing Jonathan Covey wants from the gloomy, moldering isle of Kelcarrow is to leave it. Summer is ending, and his friends are looking forward to college on the mainland, unaware that Jonathan was not accepted to join them. He'll be left behind with nothing but the ocean's haunts and a rising dread of being abandoned.\n\nIn an act of wild desperation, Jonathan pays a tithe to Scorpion Deep, an eldritch sea god who many of the locals have dismissed as myth. He wants to forget the past, he wants to follow his friends, and most of all he wants to finally escape.\n\nTo his shock and horror, the ritual works—Scorpion Deep awakens. And despite his terror, Jonathan can't help but feel drawn toward the ageless entity that seems just as mutually obsessed with him. As scales start growing down his spine and Scorpion Deep's adoration of him turns bloody, Jonathan realizes the only way to end the nightmare is to destroy the monster one way or another.\n\nBut once a god has awoken, the only way to be free is to pay a price of blood."
   },
   {
    "id": "ol:/works/OL47362208W:fr",
