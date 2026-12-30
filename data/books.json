@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:59:33.529Z",
+ "updated": "2026-12-30T10:46:38.161Z",
  "books": [
   {
    "id": "ol:/works/OL45345941W:en",
@@ -688,6 +688,25 @@
    "isbn": "9788408324294",
    "link": "https://openlibrary.org/books/OL62532386M",
    "firstSeen": "2026-12-18T00:45:35.064Z",
+   "description": ""
+  },
+  {
+   "id": "ol:/works/OL47517972W:en",
+   "source": "openlibrary",
+   "workKey": "/works/OL47517972W",
+   "genre": "dark",
+   "lang": "en",
+   "title": "Deviant Need: Special Edition",
+   "authors": [
+    "L. Norell"
+   ],
+   "date": "2026-09-01",
+   "precision": "month",
+   "cover": "https://covers.openlibrary.org/b/id/15778588-L.jpg",
+   "publisher": "L. Norell",
+   "isbn": "9789199071152",
+   "link": "https://openlibrary.org/books/OL64373655M",
+   "firstSeen": "2026-12-30T10:46:38.161Z",
    "description": ""
   },
   {
