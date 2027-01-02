@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:06:15.381Z",
+ "updated": "2027-01-02T10:24:28.657Z",
  "books": [
   {
    "id": "ol:/works/OL45345941W:en",
@@ -498,25 +498,6 @@
    "link": "https://openlibrary.org/books/OL61527634M",
    "firstSeen": "2026-12-18T00:47:48.816Z",
    "description": "A routine call fractures reality when Mark encounters a woman erased from every system. Trapped between the City’s machines and his unraveling mind, he finds an ancient symbol everywhere — on walls, in logos, branded into flesh. A silent war is unfolding. And Mark is already changing. Dark metaphysical cyberpunk."
-  },
-  {
-   "id": "ol:/works/OL28182435W:en",
-   "source": "openlibrary",
-   "workKey": "/works/OL28182435W",
-   "genre": "fantasy",
-   "lang": "en",
-   "title": "The Fall",
-   "authors": [
-    "Ryan Cahill"
-   ],
-   "date": "2026-06-16",
-   "precision": "day",
-   "cover": "https://covers.openlibrary.org/b/id/15265759-L.jpg",
-   "publisher": "The Broken Binding Publishing",
-   "isbn": "9781836980063",
-   "link": "https://openlibrary.org/books/OL62694608M",
-   "firstSeen": "2026-12-18T00:45:35.064Z",
-   "description": "The Order have watched over the continent of Epheria for thousands of years. But there are those who believe The Order has had its day. That it is corrupt, indulgent, and deceitful – that it is ready to fall.\n\nThe City of Ilnaen is on fire.\nDragons fill the skies.\nTraitors fill the streets.\n\nThe Fall is a prequel novella that takes place four hundred years before the events in Of Blood and Fire – book one in The Bound and The Broken series."
   },
   {
    "id": "ol:/works/OL46030632W:en",
